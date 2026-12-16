@@ -1,0 +1,24 @@
+case=zero-broker-id result=temINVALID expected=temINVALID status=PASS
+case=amount-zero result=temBAD_AMOUNT expected=temBAD_AMOUNT status=PASS
+case=amount-illegal result=temBAD_AMOUNT expected=temBAD_AMOUNT status=PASS
+case=preflight-ok result=tesSUCCESS expected=tesSUCCESS status=PASS
+case=broker-missing result=tecNO_ENTRY expected=tecNO_ENTRY status=PASS
+case=not-owner result=tecNO_PERMISSION expected=tecNO_PERMISSION status=PASS
+case=vault-missing-ledger result=tefBAD_LEDGER expected=tefBAD_LEDGER status=PASS
+case=wrong-asset result=tecWRONG_ASSET expected=tecWRONG_ASSET status=PASS
+case=non-transferable result=tecNO_PERMISSION expected=tecNO_PERMISSION status=PASS
+case=frozen-asset result=tecFROZEN expected=tecFROZEN status=PASS
+case=deep-frozen-pseudo result=tecFROZEN expected=tecFROZEN status=PASS
+case=unauthorized result=tecNO_AUTH expected=tecNO_AUTH status=PASS
+case=insufficient-funds result=tecINSUFFICIENT_FUNDS expected=tecINSUFFICIENT_FUNDS status=PASS
+case=exact-funds-ok result=tesSUCCESS expected=tesSUCCESS status=PASS
+case=cover-increases result=600 expected=600 status=PASS
+case=account-deletion-broker-gone result=tecNO_ENTRY expected=tecNO_ENTRY status=PASS
+case=resource-exhaustion-1000-deposits result=1000 expected=1000 status=PASS
+case=resource-exhaustion-fee-bound result=50 expected=50 status=PASS
+case=manifest-report.md result=7b0afbf50bd7f1510dceaead69ec00cef297090dd42ce3b25cddbd8ac9a48ec4 expected=7b0afbf50bd7f1510dceaead69ec00cef297090dd42ce3b25cddbd8ac9a48ec4 status=PASS
+case=manifest-README.md result=19efb6a84522be14b74f0b0c6a3a78bfadb841dadf9d1dbcbcc7da2734830719 expected=19efb6a84522be14b74f0b0c6a3a78bfadb841dadf9d1dbcbcc7da2734830719 status=PASS
+case=manifest-tamper-detected result=True expected=True status=PASS
+manifest-tamper recorded=7b0afbf50bd7f1510dceaead69ec00cef297090dd42ce3b25cddbd8ac9a48ec4 actual=bb55a8be3c4f716bf033c7392b195087f4b41d1a8d3411b4cab43f3c0e9f486d
+cases=21 passed=21
+harness=PASS
